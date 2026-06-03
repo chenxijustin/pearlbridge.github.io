@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html lang="en" id="htmlRoot">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PearlBridge — Your Bridge to Global Trade. Based in Dongguan, connecting the world with quality sourcing and supply chain solutions." id="metaDesc">
+  <title id="pageTitle">PearlBridge — Connecting World, Delivering Value</title>
+
+  <!-- Fonts: Inter + Noto Sans SC + JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+
+  <!-- Phosphor Icons -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#" class="nav__logo" aria-label="PearlBridge Home">
+        <svg class="nav__logo-icon" width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 26 C4 26 10 10 18 10 C26 10 32 26 32 26" stroke="#D4A843" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          <circle cx="18" cy="9" r="4.5" stroke="#D4A843" stroke-width="2" fill="none"/>
+          <line x1="4" y1="27" x2="32" y2="27" stroke="#0A2647" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+        <span class="nav__logo-text">Pearl<span class="nav__logo-accent">Bridge</span></span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#home" class="nav__link nav__link--active" data-i18n="nav.home">Home</a>
+        <a href="#about" class="nav__link" data-i18n="nav.about">About</a>
+        <a href="#services" class="nav__link" data-i18n="nav.services">Services</a>
+        <a href="#industries" class="nav__link" data-i18n="nav.industries">Industries</a>
+        <a href="#why-us" class="nav__link" data-i18n="nav.whyUs">Why Us</a>
+        <a href="#contact" class="nav__link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav__actions">
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-switcher__btn lang-switcher__btn--active" data-lang="en" aria-label="Switch to English">EN</button>
+          <span class="lang-switcher__divider"></span>
+          <button class="lang-switcher__btn" data-lang="zh" aria-label="切换到中文">中文</button>
+        </div>
+        <a href="#contact" class="btn btn--primary btn--sm" data-i18n="nav.cta">Get a Quote</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+      <div class="hero__bg-decor" aria-hidden="true">
+        <div class="hero__globe"></div>
+        <div class="hero__line hero__line--1"></div>
+        <div class="hero__line hero__line--2"></div>
+      </div>
+      <div class="container">
+        <div class="hero__content">
+          <span class="hero__badge" data-i18n="hero.badge">Based in Dongguan, China</span>
+          <h1 class="hero__title">
+            <span data-i18n="hero.title1">Your Bridge to</span><br>
+            <span class="hero__title-accent" data-i18n="hero.title2">Global Trade</span>
+          </h1>
+          <p class="hero__subtitle" data-i18n="hero.subtitle">
+            PearlBridge connects international buyers with China's finest manufacturing capabilities.
+            From sourcing to delivery, we make global trade seamless, reliable, and profitable.
+          </p>
+          <div class="hero__cta">
+            <a href="#contact" class="btn btn--primary btn--lg"><span data-i18n="hero.cta1">Start Sourcing</span> <i class="ph ph-arrow-right"></i></a>
+            <a href="#services" class="btn btn--secondary btn--lg" data-i18n="hero.cta2">Our Services</a>
+          </div>
+          <div class="hero__stats">
+            <div class="hero__stat">
+              <span class="hero__stat-num" data-count="500">500+</span>
+              <span class="hero__stat-label" data-i18n="hero.stat1">Global Clients</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num" data-count="30">30+</span>
+              <span class="hero__stat-label" data-i18n="hero.stat2">Countries Served</span>
+            </div>
+            <div class="hero__stat">
+              <span class="hero__stat-num" data-count="10">10+</span>
+              <span class="hero__stat-label" data-i18n="hero.stat3">Years Experience</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="section section--light" id="about">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="about.tag">About Us</span>
+          <h2 class="section__title"><span data-i18n="about.title1">Rooted in Dongguan,</span><br><span data-i18n="about.title2">Reaching Across the Globe</span></h2>
+          <p class="section__desc" data-i18n="about.desc">
+            As the "World's Factory," Dongguan sits at the heart of the Pearl River Delta — the world's
+            most dynamic manufacturing hub. PearlBridge leverages this unparalleled ecosystem to deliver
+            quality products at competitive prices.
+          </p>
+        </div>
+
+        <div class="about__grid">
+          <div class="about__card card">
+            <div class="about__card-icon">
+              <i class="ph ph-buildings"></i>
+            </div>
+            <h3 class="about__card-title" data-i18n="about.card1Title">Prime Location</h3>
+            <p class="about__card-text" data-i18n="about.card1Text">
+              Strategically located in Dongguan, Guangdong — the manufacturing heart of China's
+              Pearl River Delta, with direct access to Shenzhen, Guangzhou, and Hong Kong ports.
+            </p>
+          </div>
+          <div class="about__card card">
+            <div class="about__card-icon">
+              <i class="ph ph-handshake"></i>
+            </div>
+            <h3 class="about__card-title" data-i18n="about.card2Title">Trusted Partnership</h3>
+            <p class="about__card-text" data-i18n="about.card2Text">
+              We build long-term relationships with verified manufacturers and suppliers,
+              ensuring quality, compliance, and competitive pricing for every order.
+            </p>
+          </div>
+          <div class="about__card card">
+            <div class="about__card-icon">
+              <i class="ph ph-globe"></i>
+            </div>
+            <h3 class="about__card-title" data-i18n="about.card3Title">Global Mindset</h3>
+            <p class="about__card-text" data-i18n="about.card3Text">
+              Our international team understands cross-cultural business, speaks your language,
+              and bridges the gap between Eastern manufacturing and Western markets.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SERVICES SECTION ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="services.tag">What We Do</span>
+          <h2 class="section__title" data-i18n="services.title">End-to-End Trade Solutions</h2>
+          <p class="section__desc" data-i18n="services.desc">
+            From initial sourcing to final delivery, we handle every step of your supply chain.
+          </p>
+        </div>
+
+        <div class="services__grid">
+          <div class="services__card card card--featured">
+            <div class="services__card-num">01</div>
+            <h3 class="services__card-title" data-i18n="services.card1Title">Product Sourcing</h3>
+            <p class="services__card-text" data-i18n="services.card1Text">
+              Find the right manufacturers and products across Dongguan and the Pearl River Delta.
+              We vet suppliers, negotiate pricing, and ensure quality standards are met.
+            </p>
+            <ul class="services__card-list">
+              <li data-i18n="services.card1Item1">Supplier verification & audits</li>
+              <li data-i18n="services.card1Item2">Price negotiation & optimization</li>
+              <li data-i18n="services.card1Item3">Sample procurement & testing</li>
+              <li data-i18n="services.card1Item4">Multi-supplier coordination</li>
+            </ul>
+          </div>
+
+          <div class="services__card card card--featured">
+            <div class="services__card-num">02</div>
+            <h3 class="services__card-title" data-i18n="services.card2Title">Quality Control</h3>
+            <p class="services__card-text" data-i18n="services.card2Text">
+              Comprehensive quality assurance throughout production, from raw materials to finished
+              goods. We ensure your products meet international standards.
+            </p>
+            <ul class="services__card-list">
+              <li data-i18n="services.card2Item1">In-line production inspection</li>
+              <li data-i18n="services.card2Item2">Pre-shipment final inspection</li>
+              <li data-i18n="services.card2Item3">Lab testing & certification</li>
+              <li data-i18n="services.card2Item4">Detailed QC reports</li>
+            </ul>
+          </div>
+
+          <div class="services__card card card--featured">
+            <div class="services__card-num">03</div>
+            <h3 class="services__card-title" data-i18n="services.card3Title">Logistics & Shipping</h3>
+            <p class="services__card-text" data-i18n="services.card3Text">
+              End-to-end logistics management from factory to your warehouse. Sea freight, air
+              freight, and multimodal solutions optimized for cost and speed.
+            </p>
+            <ul class="services__card-list">
+              <li data-i18n="services.card3Item1">FCL & LCL sea freight</li>
+              <li data-i18n="services.card3Item2">Express air freight</li>
+              <li data-i18n="services.card3Item3">Customs clearance</li>
+              <li data-i18n="services.card3Item4">Warehousing & consolidation</li>
+            </ul>
+          </div>
+
+          <div class="services__card card card--featured">
+            <div class="services__card-num">04</div>
+            <h3 class="services__card-title" data-i18n="services.card4Title">OEM & Custom Manufacturing</h3>
+            <p class="services__card-text" data-i18n="services.card4Text">
+              Bring your designs to life with our OEM/ODM network. From prototyping to mass
+              production, we manage the entire manufacturing process.
+            </p>
+            <ul class="services__card-list">
+              <li data-i18n="services.card4Item1">Design-to-production support</li>
+              <li data-i18n="services.card4Item2">Mold & tooling management</li>
+              <li data-i18n="services.card4Item3">Production scheduling</li>
+              <li data-i18n="services.card4Item4">IP protection & NDAs</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INDUSTRIES SECTION ===== -->
+    <section class="section section--dark" id="industries">
+      <div class="container">
+        <div class="section__header section__header--light">
+          <span class="section__tag section__tag--light" data-i18n="industries.tag">Industries We Serve</span>
+          <h2 class="section__title section__title--light" data-i18n="industries.title">Diverse Manufacturing Expertise</h2>
+          <p class="section__desc section__desc--light" data-i18n="industries.desc">
+            Dongguan's industrial ecosystem spans hundreds of specialized sectors. We focus on
+            the categories where we have the deepest expertise and strongest supplier networks.
+          </p>
+        </div>
+
+        <div class="industries__grid">
+          <div class="industries__item">
+            <i class="ph ph-device-mobile industries__item-icon"></i>
+            <span class="industries__item-name" data-i18n="industries.item1">Electronics & Components</span>
+          </div>
+          <div class="industries__item">
+            <i class="ph ph-shirt-folded industries__item-icon"></i>
+            <span class="industries__item-name" data-i18n="industries.item2">Apparel & Textiles</span>
+          </div>
+          <div class="industries__item">
+            <i class="ph ph-house industries__item-icon"></i>
+            <span class="industries__item-name" data-i18n="industries.item3">Home & Furniture</span>
+          </div>
+          <div class="industries__item">
+            <i class="ph ph-hard-drives industries__item-icon"></i>
+            <span class="industries__item-name" data-i18n="industries.item4">Hardware & Machinery</span>
+          </div>
+          <div class="industries__item">
+            <i class="ph ph-package industries__item-icon"></i>
+            <span class="industries__item-name" data-i18n="industries.item5">Packaging & Printing</span>
+          </div>
+          <div class="industries__item">
+            <i class="ph ph-baby industries__item-icon"></i>
+            <span class="industries__item-name" data-i18n="industries.item6">Toys & Gifts</span>
+          </div>
+          <div class="industries__item">
+            <i class="ph ph-lightbulb industries__item-icon"></i>
+            <span class="industries__item-name" data-i18n="industries.item7">Lighting & LED</span>
+          </div>
+          <div class="industries__item">
+            <i class="ph ph-first-aid industries__item-icon"></i>
+            <span class="industries__item-name" data-i18n="industries.item8">Medical Supplies</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WHY US SECTION ===== -->
+    <section class="section" id="why-us">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="why.tag">Why Choose Us</span>
+          <h2 class="section__title" data-i18n="why.title">The PearlBridge Advantage</h2>
+        </div>
+
+        <div class="why__grid">
+          <div class="why__card card">
+            <div class="why__card-top">
+              <i class="ph ph-map-pin why__card-icon"></i>
+              <h3 class="why__card-title" data-i18n="why.card1Title">On-the-Ground Presence</h3>
+            </div>
+            <p class="why__card-text" data-i18n="why.card1Text">
+              Our team is physically based in Dongguan. We visit factories, inspect production lines,
+              and maintain face-to-face relationships that virtual agents cannot replicate.
+            </p>
+          </div>
+
+          <div class="why__card card">
+            <div class="why__card-top">
+              <i class="ph ph-certificate why__card-icon"></i>
+              <h3 class="why__card-title" data-i18n="why.card2Title">Verified Supply Chain</h3>
+            </div>
+            <p class="why__card-text" data-i18n="why.card2Text">
+              Every supplier in our network undergoes rigorous verification — from business licenses
+              to factory audits, ensuring you work only with legitimate, capable partners.
+            </p>
+          </div>
+
+          <div class="why__card card">
+            <div class="why__card-top">
+              <i class="ph ph-currency-circle-dollar why__card-icon"></i>
+              <h3 class="why__card-title" data-i18n="why.card3Title">Transparent Pricing</h3>
+            </div>
+            <p class="why__card-text" data-i18n="why.card3Text">
+              No hidden markups or opaque cost structures. We provide detailed cost breakdowns
+              so you know exactly where your money goes at every stage.
+            </p>
+          </div>
+
+          <div class="why__card card">
+            <div class="why__card-top">
+              <i class="ph ph-chat-circle-text why__card-icon"></i>
+              <h3 class="why__card-title" data-i18n="why.card4Title">Bilingual Communication</h3>
+            </div>
+            <p class="why__card-text" data-i18n="why.card4Text">
+              Fluent in English, Mandarin, and Cantonese. We eliminate language barriers and
+              cultural misunderstandings that often derail international trade.
+            </p>
+          </div>
+
+          <div class="why__card card">
+            <div class="why__card-top">
+              <i class="ph ph-shield-check why__card-icon"></i>
+              <h3 class="why__card-title" data-i18n="why.card5Title">Risk Mitigation</h3>
+            </div>
+            <p class="why__card-text" data-i18n="why.card5Text">
+              From quality inspections to payment protection, we implement safeguards at every
+              step to minimize your exposure to trade risks.
+            </p>
+          </div>
+
+          <div class="why__card card">
+            <div class="why__card-top">
+              <i class="ph ph-timer why__card-icon"></i>
+              <h3 class="why__card-title" data-i18n="why.card6Title">Speed to Market</h3>
+            </div>
+            <p class="why__card-text" data-i18n="why.card6Text">
+              Our deep local network means faster supplier matching, shorter sample turnaround,
+              and more agile production scheduling to get your products to market faster.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PROCESS SECTION ===== -->
+    <section class="section section--light">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="process.tag">How It Works</span>
+          <h2 class="section__title" data-i18n="process.title">Your Journey With Us</h2>
+          <p class="section__desc" data-i18n="process.desc">
+            A streamlined 5-step process designed for clarity and efficiency.
+          </p>
+        </div>
+
+        <div class="process">
+          <div class="process__line" aria-hidden="true"></div>
+          <div class="process__steps">
+            <div class="process__step">
+              <div class="process__step-num">1</div>
+              <h4 class="process__step-title" data-i18n="process.step1Title">Consultation</h4>
+              <p class="process__step-text" data-i18n="process.step1Text">Share your product requirements, target price, and quality standards with our team.</p>
+            </div>
+            <div class="process__step">
+              <div class="process__step-num">2</div>
+              <h4 class="process__step-title" data-i18n="process.step2Title">Supplier Match</h4>
+              <p class="process__step-text" data-i18n="process.step2Text">We identify and vet the best manufacturers from our verified network for your project.</p>
+            </div>
+            <div class="process__step">
+              <div class="process__step-num">3</div>
+              <h4 class="process__step-title" data-i18n="process.step3Title">Sample & Negotiate</h4>
+              <p class="process__step-text" data-i18n="process.step3Text">Receive samples, refine specifications, and lock in pricing with our negotiation support.</p>
+            </div>
+            <div class="process__step">
+              <div class="process__step-num">4</div>
+              <h4 class="process__step-title" data-i18n="process.step4Title">Production & QC</h4>
+              <p class="process__step-text" data-i18n="process.step4Text">We oversee production with in-line inspections and conduct final QC before shipment.</p>
+            </div>
+            <div class="process__step">
+              <div class="process__step-num">5</div>
+              <h4 class="process__step-title" data-i18n="process.step5Title">Ship & Deliver</h4>
+              <p class="process__step-text" data-i18n="process.step5Text">We manage logistics, customs, and final delivery to your designated destination.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag" data-i18n="testimonials.tag">Testimonials</span>
+          <h2 class="section__title" data-i18n="testimonials.title">Trusted by Clients Worldwide</h2>
+        </div>
+
+        <div class="testimonials__grid">
+          <div class="testimonials__card card">
+            <div class="testimonials__stars">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+            </div>
+            <p class="testimonials__text" data-i18n="testimonials.text1">
+              "PearlBridge transformed our sourcing operation. Their local presence in Dongguan means
+              faster response times and better quality control than any agent we've worked with before."
+            </p>
+            <div class="testimonials__author">
+              <strong>Michael Chen</strong>
+              <span data-i18n="testimonials.author1">CEO, TechSource Inc. — USA</span>
+            </div>
+          </div>
+
+          <div class="testimonials__card card">
+            <div class="testimonials__stars">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+            </div>
+            <p class="testimonials__text" data-i18n="testimonials.text2">
+              "We saved 22% on our electronics sourcing costs in the first year alone. The team's
+              negotiation skills and supplier knowledge are exceptional."
+            </p>
+            <div class="testimonials__author">
+              <strong>Sarah Mitchell</strong>
+              <span data-i18n="testimonials.author2">Procurement Director, EuroTrade GmbH — Germany</span>
+            </div>
+          </div>
+
+          <div class="testimonials__card card">
+            <div class="testimonials__stars">
+              <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+            </div>
+            <p class="testimonials__text" data-i18n="testimonials.text3">
+              "Their OEM service is outstanding. They managed our entire production run from prototype
+              to delivery, and the quality exceeded our expectations."
+            </p>
+            <div class="testimonials__author">
+              <strong>James Okonkwo</strong>
+              <span data-i18n="testimonials.author3">Founder, AfriGoods Ltd. — Nigeria</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT / CTA SECTION ===== -->
+    <section class="section section--dark" id="contact">
+      <div class="container">
+        <div class="cta__wrapper">
+          <div class="cta__content">
+            <span class="section__tag section__tag--light" data-i18n="contact.tag">Get in Touch</span>
+            <h2 class="cta__title" data-i18n="contact.title">Ready to Start Sourcing?</h2>
+            <p class="cta__desc" data-i18n="contact.desc">
+              Tell us what you need, and our team will get back to you within 24 hours with a
+              customized sourcing proposal.
+            </p>
+
+            <form class="cta__form" id="contactForm">
+              <div class="form__row">
+                <div class="form__group">
+                  <label class="form__label" for="name" data-i18n="form.nameLabel">Full Name *</label>
+                  <input type="text" id="name" class="form__input" data-i18n-placeholder="form.namePlaceholder" placeholder="Your name" required>
+                </div>
+                <div class="form__group">
+                  <label class="form__label" for="email" data-i18n="form.emailLabel">Email Address *</label>
+                  <input type="email" id="email" class="form__input" data-i18n-placeholder="form.emailPlaceholder" placeholder="you@company.com" required>
+                </div>
+              </div>
+              <div class="form__row">
+                <div class="form__group">
+                  <label class="form__label" for="company" data-i18n="form.companyLabel">Company</label>
+                  <input type="text" id="company" class="form__input" data-i18n-placeholder="form.companyPlaceholder" placeholder="Your company name">
+                </div>
+                <div class="form__group">
+                  <label class="form__label" for="product" data-i18n="form.productLabel">Product Category</label>
+                  <select id="product" class="form__input form__select">
+                    <option value="" data-i18n="form.productDefault">Select a category</option>
+                    <option value="electronics" data-i18n="form.product1">Electronics & Components</option>
+                    <option value="apparel" data-i18n="form.product2">Apparel & Textiles</option>
+                    <option value="furniture" data-i18n="form.product3">Home & Furniture</option>
+                    <option value="hardware" data-i18n="form.product4">Hardware & Machinery</option>
+                    <option value="packaging" data-i18n="form.product5">Packaging & Printing</option>
+                    <option value="toys" data-i18n="form.product6">Toys & Gifts</option>
+                    <option value="lighting" data-i18n="form.product7">Lighting & LED</option>
+                    <option value="medical" data-i18n="form.product8">Medical Supplies</option>
+                    <option value="other" data-i18n="form.product9">Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form__group">
+                <label class="form__label" for="message" data-i18n="form.messageLabel">Tell Us About Your Requirements</label>
+                <textarea id="message" class="form__input form__textarea" rows="4" data-i18n-placeholder="form.messagePlaceholder" placeholder="Describe the products you're looking for, target quantities, quality requirements, and any other relevant details..."></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--lg btn--full-mobile">
+                <span data-i18n="form.submit">Send Inquiry</span> <i class="ph ph-paper-plane-tilt"></i>
+              </button>
+            </form>
+          </div>
+
+          <div class="cta__info">
+            <div class="cta__info-card">
+              <i class="ph ph-envelope cta__info-icon"></i>
+              <div>
+                <span class="cta__info-label" data-i18n="contact.emailLabel">Email</span>
+                <a href="mailto:info@pearlbridge.cn" class="cta__info-value">info@pearlbridge.cn</a>
+              </div>
+            </div>
+            <div class="cta__info-card">
+              <i class="ph ph-phone cta__info-icon"></i>
+              <div>
+                <span class="cta__info-label" data-i18n="contact.phoneLabel">Phone</span>
+                <a href="tel:+8676938888888" class="cta__info-value">+86 769 3888 8888</a>
+              </div>
+            </div>
+            <div class="cta__info-card">
+              <i class="ph ph-map-pin cta__info-icon"></i>
+              <div>
+                <span class="cta__info-label" data-i18n="contact.addressLabel">Address</span>
+                <span class="cta__info-value" data-i18n="contact.address">Dongguan Avenue, Nancheng District<br>Dongguan, Guangdong 523000<br>China</span>
+              </div>
+            </div>
+            <div class="cta__info-card">
+              <i class="ph ph-clock cta__info-icon"></i>
+              <div>
+                <span class="cta__info-label" data-i18n="contact.hoursLabel">Business Hours</span>
+                <span class="cta__info-value" data-i18n="contact.hours">Mon–Fri: 9:00 AM – 6:00 PM (CST)<br>Sat: 9:00 AM – 12:00 PM</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">
+            <svg width="32" height="32" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M4 26 C4 26 10 10 18 10 C26 10 32 26 32 26" stroke="#D4A843" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+              <circle cx="18" cy="9" r="4.5" stroke="#D4A843" stroke-width="2" fill="none"/>
+              <line x1="4" y1="27" x2="32" y2="27" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+            <span>Pearl<span class="footer__logo-accent">Bridge</span></span>
+          </a>
+          <p class="footer__desc" data-i18n="footer.desc">
+            Connecting World, Delivering Value.<br>
+            Your trusted bridge to global trade from Dongguan, China.
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title" data-i18n="footer.services">Services</h4>
+          <a href="#services" class="footer__link" data-i18n="footer.link1">Product Sourcing</a>
+          <a href="#services" class="footer__link" data-i18n="footer.link2">Quality Control</a>
+          <a href="#services" class="footer__link" data-i18n="footer.link3">Logistics & Shipping</a>
+          <a href="#services" class="footer__link" data-i18n="footer.link4">OEM Manufacturing</a>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title" data-i18n="footer.company">Company</h4>
+          <a href="#about" class="footer__link" data-i18n="footer.link5">About Us</a>
+          <a href="#why-us" class="footer__link" data-i18n="footer.link6">Why Choose Us</a>
+          <a href="#industries" class="footer__link" data-i18n="footer.link7">Industries</a>
+          <a href="#contact" class="footer__link" data-i18n="footer.link8">Contact</a>
+        </div>
+
+        <div class="footer__col">
+          <h4 class="footer__col-title" data-i18n="footer.connect">Connect</h4>
+          <div class="footer__social">
+            <a href="#" class="footer__social-link" aria-label="LinkedIn"><i class="ph ph-linkedin-logo"></i></a>
+            <a href="#" class="footer__social-link" aria-label="WhatsApp"><i class="ph ph-whatsapp-logo"></i></a>
+            <a href="#" class="footer__social-link" aria-label="WeChat"><i class="ph ph-wechat-logo"></i></a>
+            <a href="#" class="footer__social-link" aria-label="Email"><i class="ph ph-envelope"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p data-i18n="footer.copyright">&copy; 2026 PearlBridge Trading Co., Ltd. All rights reserved.</p>
+        <div class="footer__bottom-links">
+          <a href="#" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="#" data-i18n="footer.terms">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
